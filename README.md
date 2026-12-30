@@ -206,3 +206,12 @@ TESTNET ONLY. No seeds, private keys, or `/home/box/secure` material are in this
 
 - Summary of all rounds (1–8): [tn10-storm-2026-09-25](https://github.com/STP-KAS/tn10-storm-2026-09-25).
 - [tn10-storm-2026-09-26-explorer-check](https://github.com/STP-KAS/tn10-storm-2026-09-26-explorer-check): the TN10 explorer tx list froze at 2026-09-25 21:55:38 CEST (the public indexer stalled network-wide, ~7 min into the PHASE1 overload). Mining rewards to our address are verified live and match the balance growth exactly.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
